@@ -77,4 +77,8 @@ footer {
   text-align: center;
   color: var(--encre-douce);
   font-size: 0.9rem;
+  }
+
+  a:hover {
+  text-decoration: underline;
 }
