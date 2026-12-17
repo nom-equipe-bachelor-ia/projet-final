@@ -1,1 +1,1 @@
-# Projet final – équipe Hana, Eva, Noa
+# Projet final Linux – équipe Hana, Eva, Noa
