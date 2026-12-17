@@ -23,6 +23,8 @@ fi
 
 # Lance le nouveau conteneur.
 docker run -d --name site -p 8081:80 projet-final
+# Laisse 2 secondes à Apache pour démarrer dans le conteneur.
+sleep 2
 
 # Vérifie que le site fonctionne.
 curl -fsS --retry 5 --retry-connrefused http://localhost:8081 > /dev/null
