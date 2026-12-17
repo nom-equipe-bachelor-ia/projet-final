@@ -1,1 +1,1 @@
-# Projet final Linux – Bachelor IA
+# Projet final Linux – équipe Hana, Eva, Noa
