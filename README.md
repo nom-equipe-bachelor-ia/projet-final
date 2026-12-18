@@ -30,6 +30,8 @@ sudo nano /etc/hosts
 curl http://equipe-ia.test:8081
 ```
 
+Le site est ensuite accessible sur le port 8081 : http://equipe-ia.test:8081
+
 ## Les scripts
 
 ### `scripts/deploy.sh`
